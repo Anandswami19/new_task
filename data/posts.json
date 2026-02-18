@@ -1,0 +1,13 @@
+[
+  {
+    "id": "93af4a83-2809-44a9-9bdb-7be6919ba96e",
+    "userId": "user1",
+    "content": "Hello World",
+    "createdAt": 1771432963303,
+    "likes": [
+      "user2"
+    ],
+    "comments": [],
+    "shareCount": 0
+  }
+]
